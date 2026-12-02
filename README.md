@@ -3,7 +3,7 @@
 
 <h2>Acerca de mí</h2>
 
-<p>👨‍💻  Desarrollador Backend con más de 1 año de experiencia en proyectos personales, educativos y colaborativos.</p>
+<p>👨‍💻  Desarrollador Backend con 3 años de experiencia acumulada en proyectos personales, educativos y colaborativos.</p>
 <p>💡  Me encanta explorar nuevas tecnologías y construir soluciones escalables.</p>
 <p>🌱  Actualmente me encuentro aprendiendo microservicios, Docker, y patrones de arquitectura.</p>
 <p>✍️  En mi tiempo libre, estoy aprendiendo inglés.</p>
